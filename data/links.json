@@ -1,0 +1,22 @@
+[
+    {
+        "id": "contoh01",
+        "title": "GitHub saya",
+        "url": "https://github.com/ReffkiAndreaPratama",
+        "emoji": "🐙",
+        "slug": "github",
+        "visible": true,
+        "clicks": 1,
+        "order": 1
+    },
+    {
+        "id": "contoh02",
+        "title": "Telegram Cloud Drive",
+        "url": "https://github.com/ReffkiAndreaPratama/telegram-cloud-drive",
+        "emoji": "☁️",
+        "slug": "drive",
+        "visible": true,
+        "clicks": 0,
+        "order": 2
+    }
+]
